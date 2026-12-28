@@ -1,7 +1,5 @@
 [![Falcyon score](https://falcyon.com/badge/imnikoooo/flurry.svg)](https://falcyon.com/repo/imnikoooo/flurry)
 
-[![security](https://friskit.dev/badge/imnikoooo/flurry)](https://friskit.dev/imnikoooo/flurry)
-
 # Flurry
 
 An independent, calm, privacy-focused desktop browser built on ungoogled-chromium by Niko, with zero Google bloat and thoughtful everyday tools.
