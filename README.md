@@ -1,6 +1,6 @@
 [![Falcyon score](https://falcyon.com/badge/imnikoooo/flurry.svg)](https://falcyon.com/repo/imnikoooo/flurry)
 
-![security](https://secure-scope.onrender.com/badge?repo=https://github.com/imnikoooo/flurry)   
+[![security](https://friskit.dev/badge/imnikoooo/flurry)](https://friskit.dev/imnikoooo/flurry)
 
 # Flurry
 
