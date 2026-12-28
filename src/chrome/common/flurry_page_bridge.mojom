@@ -1,0 +1,9 @@
+// Copyright 2026 The Flurry Authors
+// Use of this source code is governed by a BSD-style license that can be
+// found in the LICENSE file.
+
+module flurry.mojom;
+
+interface FlurryPageBridge {
+  SendMessage(string json_payload) => (string json_response);
+};

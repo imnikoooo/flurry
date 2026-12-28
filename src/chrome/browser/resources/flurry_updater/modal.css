@@ -1,0 +1,162 @@
+#flurry-upd-overlay {
+  all: initial;
+  align-items: center !important;
+  background: rgba(8, 10, 15, 0.56) !important;
+  backdrop-filter: blur(6px) !important;
+  -webkit-backdrop-filter: blur(6px) !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  font-family: 'Google Sans', 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif !important;
+  inset: 0 !important;
+  justify-content: center !important;
+  padding: 20px !important;
+  position: fixed !important;
+  z-index: 2147483647 !important;
+}
+
+#flurry-upd-overlay * {
+  box-sizing: border-box !important;
+  font-family: inherit !important;
+}
+
+#flurry-upd-overlay .flurry-upd-card {
+  background: #0c0f15 !important;
+  border: 1px solid rgba(197, 180, 243, 0.28) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 20px 56px rgba(0, 0, 0, 0.62) !important;
+  color: #e8e6f0 !important;
+  max-width: 390px !important;
+  padding: 20px 22px 18px !important;
+  width: 100% !important;
+}
+
+#flurry-upd-overlay .flurry-upd-header {
+  align-items: center !important;
+  display: flex !important;
+  gap: 8px !important;
+  margin: 0 0 10px !important;
+}
+
+#flurry-upd-overlay .flurry-upd-dot {
+  background: #c5b4f3 !important;
+  border-radius: 50% !important;
+  display: inline-block !important;
+  height: 7px !important;
+  width: 7px !important;
+}
+
+#flurry-upd-overlay .flurry-upd-badge {
+  color: #9894a8 !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  line-height: 1 !important;
+}
+
+#flurry-upd-overlay .flurry-upd-title {
+  color: #e8e6f0 !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.015em !important;
+  line-height: 1.3 !important;
+  margin: 0 0 8px !important;
+}
+
+#flurry-upd-overlay .flurry-upd-desc {
+  color: #a9a4b8 !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  margin: 0 0 16px !important;
+}
+
+#flurry-upd-overlay .flurry-upd-check {
+  align-items: center !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  gap: 9px !important;
+  margin: 0 0 18px !important;
+  position: relative !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+#flurry-upd-overlay .flurry-upd-checkbox {
+  height: 1px !important;
+  opacity: 0 !important;
+  position: absolute !important;
+  width: 1px !important;
+}
+
+#flurry-upd-overlay .flurry-upd-checkbox-box {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.24) !important;
+  border-radius: 5px !important;
+  display: inline-block !important;
+  flex-shrink: 0 !important;
+  height: 16px !important;
+  position: relative !important;
+  transition: background 140ms ease, border-color 140ms ease !important;
+  width: 16px !important;
+}
+
+#flurry-upd-overlay .flurry-upd-checkbox:checked + .flurry-upd-checkbox-box {
+  background: #c5b4f3 !important;
+  border-color: #c5b4f3 !important;
+}
+
+#flurry-upd-overlay .flurry-upd-checkbox:checked + .flurry-upd-checkbox-box::after {
+  border-bottom: 2px solid #0c0f15 !important;
+  border-right: 2px solid #0c0f15 !important;
+  content: '' !important;
+  height: 8px !important;
+  left: 4.5px !important;
+  position: absolute !important;
+  top: 1.5px !important;
+  transform: rotate(40deg) !important;
+  width: 4px !important;
+}
+
+#flurry-upd-overlay .flurry-upd-check-text {
+  color: #b7b3c6 !important;
+  font-size: 12.5px !important;
+  line-height: 1 !important;
+}
+
+#flurry-upd-overlay .flurry-upd-actions {
+  display: flex !important;
+  gap: 10px !important;
+  justify-content: flex-end !important;
+  margin: 0 !important;
+}
+
+#flurry-upd-overlay .flurry-upd-btn {
+  appearance: none !important;
+  border-radius: 8px !important;
+  cursor: pointer !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  line-height: 1 !important;
+  padding: 9px 15px !important;
+  transition: background 140ms ease, border-color 140ms ease, filter 140ms ease !important;
+}
+
+#flurry-upd-overlay .flurry-upd-btn-cancel {
+  background: #141925 !important;
+  border: 1px solid #262e40 !important;
+  color: #e8e6f0 !important;
+}
+
+#flurry-upd-overlay .flurry-upd-btn-cancel:hover {
+  background: #1b2232 !important;
+  border-color: #364159 !important;
+}
+
+#flurry-upd-overlay .flurry-upd-btn-install {
+  background: #c5b4f3 !important;
+  border: 1px solid transparent !important;
+  color: #0c0f15 !important;
+  font-weight: 600 !important;
+}
+
+#flurry-upd-overlay .flurry-upd-btn-install:hover {
+  filter: brightness(1.06) !important;
+}

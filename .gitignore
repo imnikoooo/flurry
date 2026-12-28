@@ -1,0 +1,11 @@
+/build/
+/out/
+test_profile*/
+.gcs_entries
+*.exe
+*.dll
+*.pdb
+*.pak
+*.lib
+*.obj
+*.crx

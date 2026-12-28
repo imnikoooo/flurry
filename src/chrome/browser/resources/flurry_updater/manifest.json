@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Flurry Update Notifier",
+  "version": "1.2.1",
+  "description": "Anonymously checks for newer Flurry releases at browser startup.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAg6IXwLDLn9c9NNa2GIQrnLrbRQWyEKa0LFVOtJiI2cQ4xaez3Y8cJjXgKjR8WZrXMLKuU7qIw8vQaom7nBHyDA7EKCkuG9bv9HMFcnQAb/TvK+mtfdP3bIjUT0J/t6HYa0g+3DADZSuJHCPtjF1NJVKY9v0d/HOpJxKG517qcNawNEUmxLC7bxnANYzynhxHjgy3LqqKKPoDp4FiHQWgqAPeMZLh54FGE3GueJMzLyYkhJeiza2hZUKY7ZCR4NtnrtrqmPb9+ANHdoMtbQyup52VkE7EGRt3JOMQ6a9l5hBmIuJGYYacqxcHsfIvUmAjtg/uaXV2tg7NmJFyXIcs7wIDAQAB",
+  "permissions": [
+    "notifications",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://raw.githubusercontent.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "modal.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "128": "icon128.png"
+  }
+}
