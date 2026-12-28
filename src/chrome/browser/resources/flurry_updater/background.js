@@ -1,7 +1,7 @@
 const CURRENT_VERSION = '1.2.1';
 const VERSION_URL =
     'https://raw.githubusercontent.com/imnikoooo/Flurry-upd/main/version.txt';
-const RELEASE_URL = 'https://github.com/imnikoooo/Flurry-upd/releases/latest';
+const RELEASE_URL = 'https://github.com/imnikoooo/flurry/releases/latest';
 const DISMISSED_VERSION_KEY = 'flurryUpdaterDismissedVersion';
 const SESSION_CANCELLED_KEY = 'flurryUpdaterSessionCancelledVersion';
 
