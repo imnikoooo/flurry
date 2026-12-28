@@ -21,7 +21,7 @@ You can message me directly with no account, phone number, or email required via
 Publishing SHA-256 checksums allows you to verify that your downloaded binary is byte-for-byte identical to the official release build and has not been tampered with or corrupted in transit.
 
 ### Flurry v1.2.1 (Windows x64)
-- **`mini_installer.exe`**: `6F7B6146DA54D1365C1A38E69E690E5DBF79F61353F4943DF4D58C6E80295763`
+- **`mini_installer.exe`**: `F91BB6F79B0C82F59590F89700934B4025CC295B4E4A5F8C22F70748F7ACDC18`
 - **`chrome.exe`**: `B5CD2DBEA5727AC2AA7B3DFD7356378CFEE88DB98953A32E98E7702D68592B00`
 - **`chrome.dll`**: `A8E99CB0BD6260DE5A2AF3CCE2363974AD6E55C3B842B0D50D03B60B0FC8E60B`
 
@@ -39,7 +39,7 @@ Using **Command Prompt (`cmd`)**:
 certutil -hashfile mini_installer.exe SHA256
 ```
 
-Confirm that the printed hash matches `6F7B6146DA54D1365C1A38E69E690E5DBF79F61353F4943DF4D58C6E80295763` (case-insensitive).
+Confirm that the printed hash matches `F91BB6F79B0C82F59590F89700934B4025CC295B4E4A5F8C22F70748F7ACDC18` (case-insensitive).
 
 ## Privacy & Third-Party Architecture Notes
 - **VirusTotal hash lookup** computes or reads the local SHA-256 digest (`virustotal.com/gui/file/<sha256>`) and never uploads user files automatically.
