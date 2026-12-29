@@ -1,8 +1,24 @@
-[![Falcyon score](https://falcyon.com/badge/imnikoooo/flurry.svg)](https://falcyon.com/repo/imnikoooo/flurry)
+<div align="center">
+
+<img src="assets/flurry_256.png" alt="Flurry" width="84">
 
 # Flurry
 
-An independent, calm, privacy-focused desktop browser built on ungoogled-chromium by Niko, with zero Google bloat and thoughtful everyday tools.
+An independent, privacy-focused desktop browser built on **ungoogled-chromium** (`159.0.8154.58`).
+
+[![Release](https://img.shields.io/github/v/release/imnikoooo/flurry?style=flat&color=c5b4f3&labelColor=18181b)](https://github.com/imnikoooo/flurry/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/imnikoooo/flurry/total?style=flat&color=8b7ec8&labelColor=18181b)](https://github.com/imnikoooo/flurry/releases)
+[![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-6e6a86?style=flat&labelColor=18181b)](https://github.com/imnikoooo/flurry/releases/latest)
+[![License](https://img.shields.io/github/license/imnikoooo/flurry?style=flat&color=6e6a86&labelColor=18181b)](LICENSE)
+[![Falcyon score](https://falcyon.com/badge/imnikoooo/flurry.svg)](https://falcyon.com/repo/imnikoooo/flurry)
+[![Falcyon safety](https://falcyon.com/badge/imnikoooo/flurry.svg?style=verdict&label=safety)](https://falcyon.com/repo/imnikoooo/flurry)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-Report-394EFF?style=flat&labelColor=18181b&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/F91BB6F79B0C82F59590F89700934B4025CC295B4E4A5F8C22F70748F7ACDC18)
+
+[Download v1.2.1](https://github.com/imnikoooo/flurry/releases/latest) · [Verify SHA-256](SECURITY.md#verifying-downloads-sha-256-checksums) · [VirusTotal](https://www.virustotal.com/gui/file/F91BB6F79B0C82F59590F89700934B4025CC295B4E4A5F8C22F70748F7ACDC18) · [Falcyon Report](https://falcyon.com/repo/imnikoooo/flurry) · [Security Policy](SECURITY.md)
+
+</div>
+
+---
 
 ## Features (v1.2.1)
 
@@ -12,9 +28,42 @@ An independent, calm, privacy-focused desktop browser built on ungoogled-chromiu
 - **Inline Burner Email & Provider Switcher** — Minimal inline icon on signup email fields supporting a live-polling built-in disposable inbox plus DuckDuckGo Email, Addy.io, SimpleLogin, and custom domains (toggleable in `flurry://settings/privacy`).
 - **Ephemeral Site Permissions** — *"Allow until tab closed"* option in site permission prompts that revokes temporary grants automatically when the tab closes.
 - **Edit Page Text (`Ctrl+Shift+E` / Right-click)** — Direct text editing and image replace/remove with navigation lock, reset, and customizable shortcut.
-- **Flexible Workspace Layouts** — Switch between **Classic**, **Dynamic**, **Compact**, and **Vertical** tab layouts, centered omnibox, minimal URL mode, and frameless mode in `flurry://settings/appearance`.
-- **Scan with VirusTotal** — Privacy-first local SHA-256 hash lookup right from Downloads (with a one-time 7-second legal disclaimer and drag-and-drop upload fallback for unindexed files).
-- **Calm Onboarding & Pages** — Redesigned `flurry://welcome` setup (with explicit consent before local profile scanning), `flurry://about`, minimal dark New Tab Page, and custom snowy dark offline dinosaur page.
+- **Workspace Layouts** — Switch between **Classic**, **Dynamic**, **Compact**, and **Vertical** tab layouts, centered omnibox, minimal URL mode, and frameless mode in `flurry://settings/appearance`.
+- **Scan with VirusTotal** — Privacy-first local SHA-256 hash lookup right from Downloads (with a one-time 7-second legal disclaimer; never uploads files automatically).
+- **Minimal Custom Pages** — `flurry://welcome` setup (with explicit consent before local profile scanning), `flurry://about`, clean dark New Tab Page, and custom offline dinosaur page.
+
+---
+
+## Verification & Safety
+
+Windows SmartScreen can warn on unsigned indie executables simply because there is no paid code-signing certificate. You can inspect everything in this repository and verify the downloaded binaries before running them:
+
+- **Source & Repo Audit:** Checked by [Falcyon (`99/100 · clear`)](https://falcyon.com/repo/imnikoooo/flurry) and [ScanRepo](https://www.scanrepo.dev).
+- **VirusTotal Scan (`mini_installer.exe`):** [View report](https://www.virustotal.com/gui/file/F91BB6F79B0C82F59590F89700934B4025CC295B4E4A5F8C22F70748F7ACDC18) (`1/66` — Trapmine ML heuristic on unsigned `.exe`; 65 vendors clean).
+- **Open Diffs:** Every modification over upstream `ungoogled-chromium` is public in [`src/`](src/) and [`patches/flurry-chromium.patch`](patches/flurry-chromium.patch).
+- **SHA-256 Checksums:** Published in [`SHA256SUMS.txt`](SHA256SUMS.txt) and [`SECURITY.md`](SECURITY.md).
+
+<details>
+<summary>Verify <code>mini_installer.exe</code> SHA-256 locally (PowerShell / cmd)</summary>
+
+**PowerShell:**
+```powershell
+Get-FileHash .\mini_installer.exe -Algorithm SHA256
+```
+
+**Command Prompt (`cmd`):**
+```bat
+certutil -hashfile mini_installer.exe SHA256
+```
+
+Expected `v1.2.1` SHA-256 (`mini_installer.exe`):
+```text
+F91BB6F79B0C82F59590F89700934B4025CC295B4E4A5F8C22F70748F7ACDC18
+```
+
+</details>
+
+---
 
 ## Repository Structure
 
@@ -24,7 +73,8 @@ An independent, calm, privacy-focused desktop browser built on ungoogled-chromiu
 - [`flags.windows.gn`](flags.windows.gn) — GN build configuration flags used for Windows builds.
 - [`SECURITY.md`](SECURITY.md) & [`SHA256SUMS.txt`](SHA256SUMS.txt) — Release SHA-256 verification hashes and private security contact.
 
-## Building from Source (Windows x64)
+<details>
+<summary>Building from Source (Windows x64)</summary>
 
 1. Prepare an `ungoogled-chromium-windows` (`159.0.8154.58`) checkout via [ungoogled-chromium-windows](https://github.com/ungoogled-software/ungoogled-chromium-windows).
 2. Copy the contents of [`src/`](src/) into `build/src/`.
@@ -35,9 +85,14 @@ An independent, calm, privacy-focused desktop browser built on ungoogled-chromiu
    ninja -C out\Default chrome mini_installer
    ```
 
+</details>
+
+---
+
 ## A Few Notes Before You Use Flurry
 
 I want to be completely upfront about what Flurry is, and what it isn't:
+
 1. **Solo Indie Passion Project:** Flurry is maintained by one developer (me) in my spare time, not a company or security team.
 2. **Update Schedule:** Security patches rely on upstream ungoogled-chromium releases and may lag behind official Chrome releases. Please do not rely on Flurry for high-risk security or sensitive threat models.
 3. **Built with Modern Tools:** Like many solo indie projects, Flurry was built using a mix of upstream patches and AI-assisted development tools, then tested by hand. If you spot a rough edge or a bug, polite bug reports and pull requests are always welcome!
