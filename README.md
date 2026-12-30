@@ -14,7 +14,7 @@ An independent, privacy-focused desktop browser built on **ungoogled-chromium** 
 [![Falcyon safety](https://falcyon.com/badge/imnikoooo/flurry.svg?style=verdict&label=safety)](https://falcyon.com/repo/imnikoooo/flurry)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-Report-394EFF?style=flat&labelColor=18181b&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/F91BB6F79B0C82F59590F89700934B4025CC295B4E4A5F8C22F70748F7ACDC18)
 
-[Download v1.2.1](https://github.com/imnikoooo/flurry/releases/latest) · [Verify SHA-256](SECURITY.md#verifying-downloads-sha-256-checksums) · [VirusTotal](https://www.virustotal.com/gui/file/F91BB6F79B0C82F59590F89700934B4025CC295B4E4A5F8C22F70748F7ACDC18) · [Falcyon Report](https://falcyon.com/repo/imnikoooo/flurry) · [Security Policy](SECURITY.md)
+[Download latest](https://github.com/imnikoooo/flurry/releases/latest) · [Verify SHA-256](SECURITY.md#verifying-downloads-sha-256-checksums) · [VirusTotal](https://www.virustotal.com/gui/file/F91BB6F79B0C82F59590F89700934B4025CC295B4E4A5F8C22F70748F7ACDC18) · [Falcyon Report](https://falcyon.com/repo/imnikoooo/flurry) · [Security Policy](SECURITY.md)
 
 </div>
 
@@ -31,6 +31,19 @@ An independent, privacy-focused desktop browser built on **ungoogled-chromium** 
 - **Workspace Layouts** — Switch between **Classic**, **Dynamic**, **Compact**, and **Vertical** tab layouts, centered omnibox, minimal URL mode, and frameless mode in `flurry://settings/appearance`.
 - **Scan with VirusTotal** — Privacy-first local SHA-256 hash lookup right from Downloads (with a one-time 7-second legal disclaimer; never uploads files automatically).
 - **Minimal Custom Pages** — `flurry://welcome` setup (with explicit consent before local profile scanning), `flurry://about`, clean dark New Tab Page, and custom offline dinosaur page.
+
+---
+
+## Features (v1.2.2)
+
+- **Redesigned setup** with subtle animations, reduced-motion support, and a choice of Light, Dark, or Follow system. Use **Scan this PC** when you want to look for profiles to import.
+- **Manual New Tab shortcuts** you add yourself. New Tab follows the browser’s color mode, and optional background frames no longer hold up the loading indicator.
+- **Site Sound Controls** to jump to a playing tab, mute or unmute it, and adjust its volume from **0% to 100%**.
+- **Fix this site** in the address bar, with quick access to a reload without cache, cookies and site data, site permissions, and uBlock Origin.
+- **uBlock Origin enabled and pinned by default** for new profiles, with a **Bundled with Flurry** badge on the Extensions page.
+- **One-click clean-link copying** from the address bar. The network error page also keeps Reload and Details clear of the game-speed switch.
+
+[Release notes and downloads](https://github.com/imnikoooo/flurry/releases/tag/v1.2.2) · [v1.2.2 installer checksum](https://github.com/imnikoooo/flurry/releases/download/v1.2.2/SHA256SUMS.txt)
 
 ---
 
