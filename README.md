@@ -51,7 +51,7 @@ An independent, privacy-focused desktop browser built on **ungoogled-chromium** 
 
 Windows SmartScreen can warn on unsigned indie executables simply because there is no paid code-signing certificate. You can inspect everything in this repository and verify the downloaded binaries before running them:
 
-- **Source & Repo Audit:** Checked by [Falcyon (`99/100 · clear`)](https://falcyon.com/repo/imnikoooo/flurry) and [ScanRepo](https://www.scanrepo.dev).
+- **Source & Repo Audit:** Checked by [Falcyon (`98/100 · clear`)](https://falcyon.com/repo/imnikoooo/flurry) and [ScanRepo](https://www.scanrepo.dev).
 - **VirusTotal Scan (`mini_installer.exe`):** [View report](https://www.virustotal.com/gui/file/F91BB6F79B0C82F59590F89700934B4025CC295B4E4A5F8C22F70748F7ACDC18) (`1/66` — Trapmine ML heuristic on unsigned `.exe`; 65 vendors clean).
 - **Open Diffs:** Every modification over upstream `ungoogled-chromium` is public in [`src/`](src/) and [`patches/flurry-chromium.patch`](patches/flurry-chromium.patch).
 - **SHA-256 Checksums:** Published in [`SHA256SUMS.txt`](SHA256SUMS.txt) and [`SECURITY.md`](SECURITY.md).
